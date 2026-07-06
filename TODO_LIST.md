@@ -40,3 +40,4 @@ Power management : tlp
 # RELEASE_BLOCKER terminator conf
 # RELEASE_BLOCKER Ubuntu custom keyboard setup
 # RELEASE_BLOCKER ubuntu : status bar extensions
+# RELEASE_BLOCKER disable desktop: `defaults write com.apple.finder CreateDesktop false`
