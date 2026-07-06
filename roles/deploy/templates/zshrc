@@ -87,6 +87,9 @@ setopt no_beep
 # don't push the same dir twice.
 setopt pushd_ignore_dups
 
+# treat / as a word separator when moving the cursor word by word.
+WORDCHARS=${WORDCHARS//\//}
+
 ### End various configuration ###
 
 
