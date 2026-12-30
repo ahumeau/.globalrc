@@ -7,7 +7,7 @@
 	cane = commit --amend --no-edit
 	co = checkout
 	br = branch
-	gr = grep --untracked --break --heading --show-function -n -C 3
+	gr = grep --fixed-strings --untracked --break --heading --show-function --line-number --context 3
     wip = commit --no-verify -a -m \"WIP\"
     cia = commit --no-verify --amend --no-edit
     l = log --oneline
