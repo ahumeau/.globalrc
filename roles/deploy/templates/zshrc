@@ -265,8 +265,8 @@ done; unset compcom
 
 # bash compatibility
 autoload -U +X bashcompinit && bashcompinit
-complete -o nospace -C /usr/bin/terraform terraform
-complete -o nospace -C /usr/bin/packer packer
+complete -o nospace -C terraform terraform
+complete -o nospace -C packer packer
 # AWS cli packaging is shit
 complete -C '/usr/local/bin/aws_completer' aws
 
